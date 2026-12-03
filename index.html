@@ -3,65 +3,65 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>radvinshad 1.2.0 · مستندات کامل</title>
+<title>radvinshad 1.2.0 · مستندات رسمی</title>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#0b0f19;--card:#151c2c;--border:rgba(255,255,255,.08);--text:#e8edf7;--muted:#94a3b8;--p:#22d3ee;--p2:#a78bfa;--ok:#34d399;--w:#fbbf24}
+:root{--bg:#0b0f19;--card:#151c2c;--border:rgba(255,255,255,.08);--text:#e8edf7;--muted:#94a3b8;--p:#22d3ee;--p2:#a78bfa;--ok:#34d399}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Vazirmatn,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.85}
 body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse 70% 40% at 10% 0,rgba(34,211,238,.12),transparent),radial-gradient(ellipse 50% 30% at 100% 0,rgba(167,139,250,.1),transparent);pointer-events:none;z-index:0}
 .w{position:relative;z-index:1;width:min(100% - 1.5rem,1040px);margin-inline:auto}
 a{color:var(--p)}
-header{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(11,15,25,.85);border-bottom:1px solid var(--border)}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(11,15,25,.88);border-bottom:1px solid var(--border)}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem 0}
 .logo{font-weight:800;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:.5rem}
-.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--p),var(--p2));display:grid;place-items:center;color:#0b0f19;font-style:normal;font-size:.75rem}
-.links{display:flex;flex-wrap:wrap;gap:.15rem}
-.links a{color:var(--muted);text-decoration:none;font-size:.82rem;padding:.3rem .55rem;border-radius:999px}
+.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--p),var(--p2));display:grid;place-items:center;color:#0b0f19;font-style:normal;font-size:.75rem;font-weight:800}
+.links{display:flex;flex-wrap:wrap;gap:.1rem}
+.links a{color:var(--muted);text-decoration:none;font-size:.8rem;padding:.28rem .5rem;border-radius:999px}
 .links a:hover{background:rgba(255,255,255,.06);color:var(--text)}
-.hero{padding:2.75rem 0 1.75rem;text-align:center}
-.hero h1{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;background:linear-gradient(120deg,#fff,var(--p),var(--p2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);margin:.75rem auto 0;max-width:540px}
+.hero{padding:2.6rem 0 1.5rem;text-align:center}
+.hero h1{font-size:clamp(1.85rem,5vw,2.9rem);font-weight:800;background:linear-gradient(120deg,#fff,var(--p),var(--p2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);margin:.7rem auto 0;max-width:560px}
 .badge{display:inline-block;margin-top:1rem;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.3);color:var(--ok);font-size:.8rem;font-weight:600;padding:.25rem .75rem;border-radius:999px}
 section{padding:2rem 0;border-top:1px solid var(--border)}
-h2{font-size:1.35rem;margin-bottom:.4rem}
-h3{font-size:1.05rem;margin:1.4rem 0 .45rem;color:#c7d2fe}
-.sub{color:var(--muted);margin-bottom:1rem;font-size:.95rem}
+h2{font-size:1.35rem;margin-bottom:.35rem}
+h3{font-size:1.05rem;margin:1.35rem 0 .4rem;color:#c7d2fe}
+.sub{color:var(--muted);margin-bottom:1rem;font-size:.94rem}
 pre,code{font-family:"JetBrains Mono",ui-monospace,monospace}
-pre{background:#080c14;border:1px solid var(--border);border-radius:12px;padding:.9rem 1rem;overflow-x:auto;font-size:.78rem;line-height:1.65;direction:ltr;text-align:left;margin:.5rem 0 1rem}
+pre{background:#080c14;border:1px solid var(--border);border-radius:12px;padding:.9rem 1rem;overflow-x:auto;font-size:.77rem;line-height:1.65;direction:ltr;text-align:left;margin:.5rem 0 1rem}
 code.i{background:rgba(255,255,255,.07);padding:.1rem .35rem;border-radius:5px;font-size:.82em;direction:ltr;display:inline-block}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1rem 1.15rem;margin-bottom:.85rem}
-.card h4{font-size:.98rem;margin-bottom:.25rem}
-.card p,.card li{color:var(--muted);font-size:.9rem}
-.sig{direction:ltr;text-align:left;font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--p);margin-bottom:.35rem;word-break:break-all}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1rem 1.15rem;margin-bottom:.75rem}
+.sig{direction:ltr;text-align:left;font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--p);margin-bottom:.3rem;word-break:break-word}
+.card p{color:var(--muted);font-size:.9rem}
 .tbl{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:1rem 0}
-table{width:100%;border-collapse:collapse;min-width:520px;font-size:.88rem}
-th,td{padding:.7rem .9rem;text-align:right;border-bottom:1px solid var(--border);vertical-align:top}
-th{background:rgba(255,255,255,.03);color:var(--muted);font-size:.78rem}
+table{width:100%;border-collapse:collapse;min-width:500px;font-size:.86rem}
+th,td{padding:.65rem .85rem;text-align:right;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:rgba(255,255,255,.03);color:var(--muted);font-size:.76rem}
 tr:last-child td{border-bottom:none}
-.tag{font-size:.7rem;background:rgba(167,139,250,.15);color:#c4b5fd;padding:.1rem .4rem;border-radius:5px;margin-left:.3rem}
 .alert{border-radius:10px;padding:.8rem 1rem;margin:1rem 0;font-size:.88rem;border:1px solid}
 .alert-i{background:rgba(34,211,238,.08);border-color:rgba(34,211,238,.25);color:#a5f3fc}
 .alert-w{background:rgba(251,191,36,.08);border-color:rgba(251,191,36,.25);color:#fde68a}
 footer{padding:2rem 0;text-align:center;color:var(--muted);font-size:.85rem}
-.grid{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 ul.l{padding-right:1.15rem;color:var(--muted);margin:.3rem 0 .8rem}
 ul.l li{margin:.2rem 0}
+.grid{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 @media(max-width:640px){.links{width:100%}}
 </style>
 </head>
 <body>
 <header><div class="w nav">
-  <a class="logo" href="#"><i>RS</i> radvinshad <span style="font-weight:500;font-size:.8rem;color:var(--muted)">1.2.0</span></a>
+  <a class="logo" href="#"><i>RS</i> radvinshad <span style="font-weight:500;font-size:.78rem;color:var(--muted)">1.2.0</span></a>
   <nav class="links">
     <a href="#install">نصب</a>
+    <a href="#start">شروع</a>
     <a href="#client">Client</a>
     <a href="#msg">پیام</a>
+    <a href="#media">رسانه</a>
     <a href="#group">گروه</a>
     <a href="#poll">نظرسنجی</a>
+    <a href="#user">کاربر</a>
     <a href="#attend">حضور و غیاب</a>
-    <a href="#raw">raw API</a>
     <a href="#examples">مثال</a>
   </nav>
 </div></header>
@@ -69,253 +69,361 @@ ul.l li{margin:.2rem 0}
 <main>
 <div class="w hero">
   <h1>radvinshad</h1>
-  <p>مستندات کامل نسخه <strong>1.2.0</strong> — کلاینت شاد با API شبیه Telethon</p>
+  <p>مستندات رسمی نسخه <strong>1.2.0</strong> — کلاینت پایتون برای پیام‌رسان شاد با API ساده و کامل</p>
   <div class="badge">pip install radvinshad==1.2.0</div>
 </div>
 
+<!-- INSTALL -->
 <section id="install"><div class="w">
   <h2>نصب</h2>
   <pre><code>pip install radvinshad==1.2.0</code></pre>
-  <p class="sub">با این دستور وابستگی‌های شبکه و رمزنگاری هم نصب می‌شوند. موتور شاد (<code class="i">maxrubika</code>) داخل پکیج است.</p>
-  <div class="alert alert-i">پایتون ۳.۹ یا بالاتر لازم است.</div>
+  <p class="sub">پایتون ۳.۹ یا بالاتر. بعد از نصب:</p>
+  <pre><code>from radvinshad import Client, Attendance, AttendanceResult</code></pre>
 </div></section>
 
+<!-- QUICK START -->
+<section id="start"><div class="w">
+  <h2>شروع سریع</h2>
+<pre><code>import asyncio
+from radvinshad import Client
+
+async def main():
+    app = Client("my_session")
+    async with app:
+        print(await app.get_me())
+        await app.send_message("u0xxxxxxxx", "سلام")
+        await app.send_message("g0xxxxxxxx", "سلام گروه")
+
+asyncio.run(main())
+</code></pre>
+  <div class="alert alert-w">اولین اجرا ممکن است شماره موبایل و کد تأیید بخواهد. session در فایل ذخیره می‌شود.</div>
+  <h3>ورود با auth</h3>
+  <pre><code>app = Client(auth="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx")</code></pre>
+</div></section>
+
+<!-- CLIENT -->
 <section id="client"><div class="w">
   <h2>کلاس Client</h2>
-  <p class="sub">ورود و اتصال</p>
-<pre><code>from radvinshad import Client
-
-app = Client("my_session")
-# یا با توکن:
-app = Client(auth="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx")
-
-async with app:
-    me = await app.get_me()
-</code></pre>
+  <p class="sub">هسته اصلی کتابخانه</p>
 
   <div class="card">
     <div class="sig">Client(session=None, auth=None, private_key=None, string_session=None, password=None, platform="shad_web", api_version=6, proxy=None, timeout=30, max_retries=5, show_welcome=False, **kwargs)</div>
-    <p>ساخت کلاینت. <code class="i">session</code> نام فایل نشست است. <code class="i">auth</code> توکن آماده.</p>
+    <p>
+      <code class="i">session</code> نام فایل نشست ·
+      <code class="i">auth</code> توکن ورود ·
+      <code class="i">proxy</code> آدرس پروکسی ·
+      <code class="i">timeout</code> مهلت درخواست (ثانیه)
+    </p>
   </div>
 
+  <h3>اتصال و چرخه حیات</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
+    <tbody>
+      <tr><td><code>await start(**kwargs)</code></td><td>شروع و اتصال</td></tr>
+      <tr><td><code>await connect()</code></td><td>اتصال به سرور</td></tr>
+      <tr><td><code>await disconnect()</code></td><td>قطع اتصال</td></tr>
+      <tr><td><code>await stop()</code></td><td>توقف کامل (معادل disconnect)</td></tr>
+      <tr><td><code>async with app:</code></td><td>Context manager — اتصال و قطع خودکار</td></tr>
+      <tr><td><code>with app:</code></td><td>نسخه sync context manager</td></tr>
+      <tr><td><code>run(coro=None)</code></td><td>اجرای یک coroutine یا حلقه اصلی کلاینت</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>اطلاعات اکانت</h3>
   <div class="tbl"><table>
     <thead><tr><th>متد / ویژگی</th><th>توضیح</th></tr></thead>
     <tbody>
-      <tr><td><code>await start()</code></td><td>شروع اتصال</td></tr>
-      <tr><td><code>await connect()</code></td><td>اتصال (معادل start در صورت نبود connect)</td></tr>
-      <tr><td><code>await disconnect()</code> / <code>stop()</code></td><td>قطع اتصال</td></tr>
-      <tr><td><code>async with app</code></td><td>Context manager — اتصال و قطع خودکار</td></tr>
-      <tr><td><code>run(coro=None)</code></td><td>اجرای coroutine یا حلقه کلاینت</td></tr>
       <tr><td><code>await get_me()</code></td><td>اطلاعات اکانت فعلی</td></tr>
-      <tr><td><code>app.guid</code></td><td>شناسه اکانت (property)</td></tr>
-      <tr><td><code>app.raw</code></td><td>دسترسی مستقیم به <code class="i">maxrubika.Shad</code></td></tr>
-      <tr><td><code>on_message(*filters)</code></td><td>دکوراتور هندلر پیام</td></tr>
-      <tr><td><code>on_new_message(*filters)</code></td><td>هندلر پیام جدید</td></tr>
+      <tr><td><code>app.guid</code></td><td>شناسه اکانت لاگین‌شده</td></tr>
+      <tr><td><code>await get_entity(entity)</code></td><td>دریافت اطلاعات یک کاربر/گروه</td></tr>
+      <tr><td><code>await get_guid(entity)</code></td><td>تبدیل لینک/یوزرنیم به guid</td></tr>
     </tbody>
   </table></div>
+
+  <h3>رویدادها (هندلر)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
+    <tbody>
+      <tr><td><code>@app.on_message(*filters)</code></td><td>دریافت پیام‌ها</td></tr>
+      <tr><td><code>@app.on_new_message(*filters)</code></td><td>پیام‌های جدید</td></tr>
+    </tbody>
+  </table></div>
+<pre><code>@app.on_message()
+async def handler(event):
+    text = getattr(event, "text", None)
+    if text:
+        print(text)
+</code></pre>
 </div></section>
 
+<!-- MESSAGES -->
 <section id="msg"><div class="w">
-  <h2>پیام و رسانه</h2>
+  <h2>پیام متنی</h2>
+
   <div class="card">
     <div class="sig">await send_message(entity, message, reply_to=None, **kwargs)</div>
-    <p>ارسال متن به کاربر (<code class="i">u0...</code>) یا گروه (<code class="i">g0...</code>). <code class="i">reply_to</code> = message_id برای ریپلای.</p>
-  </div>
-  <div class="card">
-    <div class="sig">await send_photo(entity, photo, caption=None, reply_to=None, **kwargs)</div>
-    <p>ارسال عکس از مسیر فایل. معادل: <code class="i">send_image(entity, image, text=...)</code></p>
-  </div>
-  <div class="card">
-    <div class="sig">await send_file(entity, file, caption=None, **kwargs)</div>
-    <p>ارسال فایل دلخواه.</p>
+    <p>ارسال متن. <code class="i">entity</code> = <code class="i">u0...</code> یا <code class="i">g0...</code>. <code class="i">reply_to</code> شناسه پیام برای ریپلای.</p>
   </div>
   <div class="card">
     <div class="sig">await edit_message(entity, message_id, text, **kwargs)</div>
-    <p>ویرایش متن پیام.</p>
+    <p>ویرایش متن یک پیام.</p>
   </div>
   <div class="card">
     <div class="sig">await delete_messages(entity, message_ids, **kwargs)</div>
-    <p><code class="i">message_ids</code> یک id یا لیست id.</p>
+    <p>حذف یک یا چند پیام. <code class="i">message_ids</code> عدد یا لیست.</p>
   </div>
   <div class="card">
     <div class="sig">await get_last_messages(chat, limit=100)</div>
-    <p class="tag">از raw</p>
-    <p>آخرین پیام‌های چت (حداکثر حدود ۵۰۰).</p>
+    <p>آخرین پیام‌های یک چت (حداکثر حدود ۵۰۰).</p>
   </div>
   <div class="card">
-    <div class="sig">await get_entity(entity) · await get_guid(entity)</div>
-    <p>تبدیل شناسه / لینک به اطلاعات یا guid.</p>
+    <div class="sig">await get_messages(chat, **kwargs)</div>
+    <p>دریافت پیام‌های چت با فیلترهای پیشرفته.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await get_message_info(chat, message_id)</div>
+    <p>جزئیات یک پیام مشخص.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await get_messages_by_id(chat, message_ids)</div>
+    <p>دریافت چند پیام با شناسه.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await forward_messages(from_chat, message_ids, to_chat, **kwargs)</div>
+    <p>فوروارد پیام از یک چت به چت دیگر.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await search_chat_messages(chat, text, **kwargs)</div>
+    <p>جستجوی متن داخل یک چت.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await search_messages(text, **kwargs)</div>
+    <p>جستجوی سراسری پیام‌ها.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await get_pinned_messages(chat)</div>
+    <p>پیام‌های پین‌شده چت.</p>
   </div>
 </div></section>
 
+<!-- MEDIA -->
+<section id="media"><div class="w">
+  <h2>رسانه و فایل</h2>
+  <div class="card">
+    <div class="sig">await send_photo(entity, photo, caption=None, reply_to=None, **kwargs)</div>
+    <p>ارسال عکس از مسیر فایل به‌همراه کپشن اختیاری.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await send_image(entity, image, text=None, reply_to=None, **kwargs)</div>
+    <p>معادل send_photo با نام پارامتر <code class="i">text</code> برای کپشن.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await send_file(entity, file, caption=None, **kwargs)</div>
+    <p>ارسال فایل دلخواه (pdf، zip، …).</p>
+  </div>
+  <div class="card">
+    <div class="sig">await download_media(message, path=None, **kwargs)</div>
+    <p>دانلود رسانه یک پیام روی دیسک.</p>
+  </div>
+</div></section>
+
+<!-- GROUPS -->
 <section id="group"><div class="w">
   <h2>گروه</h2>
+  <h3>قفل و باز</h3>
   <div class="tbl"><table>
     <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
     <tbody>
       <tr><td><code>await lock_group(group)</code></td><td>بستن گروه — اعضا نتوانند پیام بفرستند</td></tr>
       <tr><td><code>await unlock_group(group)</code></td><td>باز کردن گروه</td></tr>
-      <tr><td><code>await close_group(group)</code></td><td>معادل lock_group</td></tr>
-      <tr><td><code>await open_group(group)</code></td><td>معادل unlock_group</td></tr>
-      <tr><td><code>await create_group(title, **kwargs)</code></td><td>ساخت گروه جدید</td></tr>
-      <tr><td><code>await delete_group(group, **kwargs)</code></td><td>حذف گروه</td></tr>
-      <tr><td><code>await join_group(group, **kwargs)</code></td><td>عضویت</td></tr>
-      <tr><td><code>await leave_group(group, **kwargs)</code></td><td>ترک گروه</td></tr>
-      <tr><td><code>await get_group_info(group)</code></td><td>اطلاعات گروه</td></tr>
-      <tr><td><code>await get_group_members(group)</code></td><td>لیست اعضا</td></tr>
-      <tr><td><code>await get_group_admins(group)</code></td><td>لیست ادمین</td></tr>
-      <tr><td><code>await edit_group_title(group, title)</code></td><td>تغییر عنوان</td></tr>
-      <tr><td><code>await get_group_link(group)</code></td><td>لینک دعوت</td></tr>
+      <tr><td><code>await close_group(group)</code></td><td>نام مستعار lock_group</td></tr>
+      <tr><td><code>await open_group(group)</code></td><td>نام مستعار unlock_group</td></tr>
     </tbody>
   </table></div>
-<pre><code>await app.lock_group("g0xxxx")
-await app.unlock_group("g0xxxx")
-info = await app.get_group_info("g0xxxx")
-members = await app.get_group_members("g0xxxx")
-</code></pre>
+
+  <h3>ساخت و عضویت</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
+    <tbody>
+      <tr><td><code>await create_group(title, **kwargs)</code></td><td>ساخت گروه جدید</td></tr>
+      <tr><td><code>await delete_group(group, **kwargs)</code></td><td>حذف گروه</td></tr>
+      <tr><td><code>await join_group(group, **kwargs)</code></td><td>عضویت در گروه (با guid یا لینک)</td></tr>
+      <tr><td><code>await leave_group(group, **kwargs)</code></td><td>ترک گروه</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>اطلاعات و مدیریت</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
+    <tbody>
+      <tr><td><code>await get_group_info(group, **kwargs)</code></td><td>اطلاعات کامل گروه</td></tr>
+      <tr><td><code>await get_group_members(group, **kwargs)</code></td><td>لیست اعضا</td></tr>
+      <tr><td><code>await get_group_admins(group, **kwargs)</code></td><td>لیست ادمین‌ها</td></tr>
+      <tr><td><code>await edit_group_title(group, title, **kwargs)</code></td><td>تغییر عنوان گروه</td></tr>
+      <tr><td><code>await get_group_link(group, **kwargs)</code></td><td>دریافت لینک دعوت</td></tr>
+      <tr><td><code>await set_group_link(group, **kwargs)</code></td><td>تنظیم / بازنشانی لینک</td></tr>
+      <tr><td><code>await ban_member(group, user, **kwargs)</code></td><td>بن کردن عضو</td></tr>
+      <tr><td><code>await unban_member(group, user, **kwargs)</code></td><td>آنبن</td></tr>
+      <tr><td><code>await add_group_members(group, users, **kwargs)</code></td><td>افزودن عضو</td></tr>
+      <tr><td><code>await set_group_admin(group, user, **kwargs)</code></td><td>ارتقاء به ادمین</td></tr>
+      <tr><td><code>await remove_group_admin(group, user, **kwargs)</code></td><td>حذف ادمین</td></tr>
+    </tbody>
+  </table></div>
 </div></section>
 
+<!-- POLLS -->
 <section id="poll"><div class="w">
   <h2>نظرسنجی</h2>
   <div class="card">
     <div class="sig">await send_poll(entity, question, options, is_anonymous=False, multiple_answers=False, **kwargs)</div>
-    <p>ارسال نظرسنجی. برای حضور و غیاب <code class="i">is_anonymous=False</code> بگذارید.</p>
+    <p>ساخت و ارسال نظرسنجی. برای دیدن اسامی رأی‌دهندگان <code class="i">is_anonymous=False</code> باشد.</p>
   </div>
   <div class="card">
     <div class="sig">await get_poll_status(poll_id)</div>
-    <p class="tag">از raw</p>
-    <p>وضعیت: تعداد رأی، درصد گزینه‌ها، state (Open/Closed).</p>
+    <p>وضعیت نظرسنجی: تعداد رأی، درصد گزینه‌ها، باز/بسته بودن.</p>
   </div>
   <div class="card">
     <div class="sig">await get_poll_option_voters(poll_id, selection_index, show_user_guids=False, all_pages=True, start_id=None)</div>
-    <p class="tag">از raw</p>
-    <p>لیست رأی‌دهندگان یک گزینه (ایندکس از ۰).</p>
+    <p>لیست رأی‌دهندگان یک گزینه. <code class="i">selection_index</code> از صفر شروع می‌شود.</p>
   </div>
-<pre><code>await app.send_poll("g0xxxx", "حضور؟", ["حاضر هستم"], is_anonymous=False)
-status = await app.get_poll_status(poll_id)
-voters = await app.get_poll_option_voters(poll_id, 0, show_user_guids=True, all_pages=True)
-</code></pre>
-  <div class="alert alert-w">نظرسنجی ناشناس معمولاً نام رأی‌دهنده برنمی‌گرداند.</div>
+  <div class="card">
+    <div class="sig">await vote_poll(poll_id, selection_index, **kwargs)</div>
+    <p>ثبت رأی روی یک گزینه.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await stop_poll(poll_id, **kwargs)</div>
+    <p>بستن نظرسنجی.</p>
+  </div>
+  <div class="card">
+    <div class="sig">await retract_poll(poll_id, **kwargs)</div>
+    <p>پس گرفتن رأی.</p>
+  </div>
+  <div class="alert alert-w">اگر نظرسنجی ناشناس باشد، نام رأی‌دهندگان در API برنمی‌گردد.</div>
 </div></section>
 
+<!-- USER -->
+<section id="user"><div class="w">
+  <h2>کاربر و پروفایل</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
+    <tbody>
+      <tr><td><code>await get_user_info(user)</code></td><td>اطلاعات یک کاربر</td></tr>
+      <tr><td><code>await get_me()</code></td><td>اطلاعات خودتان</td></tr>
+      <tr><td><code>await block(user)</code></td><td>بلاک کاربر</td></tr>
+      <tr><td><code>await unblock(user)</code></td><td>آنبلاک</td></tr>
+      <tr><td><code>await get_blocked_users()</code></td><td>لیست بلاک‌شده‌ها</td></tr>
+      <tr><td><code>await update_profile(**kwargs)</code></td><td>به‌روزرسانی پروفایل</td></tr>
+      <tr><td><code>await get_chats()</code></td><td>لیست گفتگوها</td></tr>
+      <tr><td><code>await get_contacts()</code></td><td>لیست مخاطبین</td></tr>
+    </tbody>
+  </table></div>
+  <div class="alert alert-i">شناسه‌ها معمولاً به صورت <code class="i">u0...</code> برای کاربر و <code class="i">g0...</code> برای گروه هستند.</div>
+</div></section>
+
+<!-- ATTENDANCE -->
 <section id="attend"><div class="w">
   <h2>حضور و غیاب</h2>
   <p class="sub"><code class="i">from radvinshad import Attendance, AttendanceResult</code></p>
 
-  <h3>Attendance</h3>
+  <h3>کلاس Attendance</h3>
   <div class="card">
-    <div class="sig">Attendance(app)</div>
-    <p>با یک نمونه Client ساخته می‌شود.</p>
+    <div class="sig">Attendance(client)</div>
+    <p>با یک نمونه <code class="i">Client</code> ساخته می‌شود.</p>
   </div>
   <div class="tbl"><table>
     <thead><tr><th>متد</th><th>توضیح</th></tr></thead>
     <tbody>
-      <tr><td><code>set_list(names)</code></td><td>تنظیم لیست اسامی (list از str)</td></tr>
-      <tr><td><code>add_name(name)</code></td><td>افزودن یک اسم</td></tr>
-      <tr><td><code>remove_name(name)</code></td><td>حذف اسم</td></tr>
-      <tr><td><code>clear_list()</code></td><td>پاک کردن لیست</td></tr>
-      <tr><td><code>match_name(text)</code></td><td>تطبیق یک متن با لیست</td></tr>
-      <tr><td><code>await start_message_mode(group, duration_seconds, announce=True)</code></td><td>حضور با پیام متنی</td></tr>
-      <tr><td><code>await start_poll_mode(group, question, options, wait_seconds, ...)</code></td><td>حضور با ساخت نظرسنجی جدید</td></tr>
-      <tr><td><code>await start_hybrid_mode(group, duration_seconds)</code></td><td>ترکیبی پیام + نظرسنجی</td></tr>
-      <tr><td><code>confirm(result, name)</code></td><td>تأیید دستی یک اسم مشکوک</td></tr>
+      <tr><td><code>set_list(names: list[str])</code></td><td>تنظیم لیست اسامی کلاس</td></tr>
+      <tr><td><code>add_name(name)</code></td><td>افزودن یک نفر</td></tr>
+      <tr><td><code>remove_name(name)</code></td><td>حذف از لیست</td></tr>
+      <tr><td><code>clear_list()</code></td><td>خالی کردن لیست</td></tr>
+      <tr><td><code>match_name(text) -> str | None</code></td><td>تطبیق متن اکانت با لیست (فارسی و انگلیسی)</td></tr>
+      <tr><td><code>await start_message_mode(group, duration_seconds, announce=True)</code></td><td>حضور با نوشتن اسم در گروه</td></tr>
+      <tr><td><code>await start_poll_mode(group, question, options, wait_seconds, is_anonymous=False)</code></td><td>ساخت نظرسنجی و صبر برای رأی</td></tr>
+      <tr><td><code>await start_hybrid_mode(group, duration_seconds)</code></td><td>ترکیب پیام + نظرسنجی</td></tr>
+      <tr><td><code>confirm(result, name)</code></td><td>تأیید دستی مورد مشکوک</td></tr>
       <tr><td><code>reject(result, name)</code></td><td>رد دستی</td></tr>
     </tbody>
   </table></div>
 
-  <h3>AttendanceResult</h3>
+  <h3>کلاس AttendanceResult</h3>
   <div class="tbl"><table>
-    <thead><tr><th>متد / فیلد</th><th>توضیح</th></tr></thead>
+    <thead><tr><th>فیلد / متد</th><th>توضیح</th></tr></thead>
     <tbody>
-      <tr><td><code>present</code> / <code>absent</code></td><td>لیست حاضر / غایب</td></tr>
-      <tr><td><code>pending</code> / <code>extra_present</code></td><td>مشکوک / خارج از لیست</td></tr>
+      <tr><td><code>present</code></td><td>لیست حاضرین</td></tr>
+      <tr><td><code>absent</code></td><td>لیست غایبین</td></tr>
+      <tr><td><code>pending</code></td><td>موارد نیازمند بررسی دستی</td></tr>
+      <tr><td><code>extra_present</code></td><td>رأی داده ولی در لیست نبود</td></tr>
       <tr><td><code>summary()</code></td><td>خلاصه آماری</td></tr>
       <tr><td><code>format_full_report()</code></td><td>گزارش کامل متنی</td></tr>
-      <tr><td><code>format_absent_message()</code></td><td>پیام آمادهٔ غایبین برای گروه</td></tr>
+      <tr><td><code>format_absent_message()</code></td><td>پیام آماده اعلام غایبین در گروه</td></tr>
     </tbody>
   </table></div>
+
 <pre><code>from radvinshad import Client, Attendance
 
-async with Client("s") as app:
+STUDENTS = ["علی رضایی", "مریم احمدی", "حسین محمدی"]
+
+async with Client("attendance") as app:
     att = Attendance(app)
-    att.set_list(["علی رضایی", "مریم احمدی"])
+    att.set_list(STUDENTS)
     result = await att.start_hybrid_mode("g0xxxx", duration_seconds=120)
     print(result.format_full_report())
     await app.send_message("g0xxxx", result.format_absent_message())
 </code></pre>
 </div></section>
 
-<section id="raw"><div class="w">
-  <h2>raw API — همه متدهای maxrubika</h2>
-  <p class="sub">هر متدی که در <code class="i">maxrubika.Shad</code> هست از طریق <code class="i">app</code> یا <code class="i">app.raw</code> در دسترس است (<code class="i">__getattr__</code>).</p>
-  <div class="grid">
-    <div class="card"><h4>پیام</h4><p><code class="i">get_messages</code> <code class="i">get_message_info</code> <code class="i">forward_messages</code> <code class="i">search_chat_messages</code> و …</p></div>
-    <div class="card"><h4>نظرسنجی</h4><p><code class="i">vote_poll</code> <code class="i">stop_poll</code> <code class="i">retract_poll</code> <code class="i">get_poll_status</code></p></div>
-    <div class="card"><h4>کاربر</h4><p><code class="i">get_user_info</code> <code class="i">block</code> <code class="i">unblock</code> و پروفایل</p></div>
-    <div class="card"><h4>گروه / کانال</h4><p>ادمین، بن، لینک، تنظیمات</p></div>
-  </div>
-<pre><code># هر دو معادل‌اند اگر متد روی Shad باشد:
-await app.get_poll_status(poll_id)
-await app.raw.get_poll_status(poll_id)
-</code></pre>
-  <div class="alert alert-i">برای لیست کامل متدهای سطح پایین به مستندات <strong>maxrubika</strong> مراجعه کنید. radvinshad لایهٔ راحتی روی همان است.</div>
-</div></section>
-
+<!-- EXAMPLES -->
 <section id="examples"><div class="w">
-  <h2>مثال‌های کاربردی</h2>
+  <h2>مثال‌های بیشتر</h2>
 
-  <h3>پیام ساده</h3>
-<pre><code>import asyncio
-from radvinshad import Client
-
-async def main():
-    async with Client("my_session") as app:
-        await app.send_message("u0xxxx", "سلام")
-asyncio.run(main())
+  <h3>قفل گروه هنگام حضور و غیاب</h3>
+<pre><code>await app.lock_group(GROUP)
+result = await att.start_poll_mode(GROUP, "حضور؟", ["حاضر"], wait_seconds=90)
+await app.unlock_group(GROUP)
+await app.send_message(GROUP, result.format_absent_message())
 </code></pre>
 
-  <h3>چند گروه — حضور و غیاب از نظرسنجی موجود</h3>
+  <h3>چند گروه همزمان</h3>
 <pre><code>GROUPS = {
     "ریاضی": "g0Dkl4T03286adcc691ffbfbc86ccb4c",
     "تفکر":  "g0Dkl6z05c70d3b575420def36733eaf",
 }
-STUDENTS = ["نام فامیل", ...]
 
-async with Client("attendance_session") as app:
-    for title, guid in GROUPS.items():
-        msgs = await app.get_last_messages(guid, limit=150)
-        # پیدا کردن poll_id در msgs
-        # voters = await app.get_poll_option_voters(poll_id, 0, show_user_guids=True, all_pages=True)
-        # تطبیق با STUDENTS و send_message غایبین
+async with Client("s") as app:
+    for name, guid in GROUPS.items():
+        print("گروه:", name)
+        messages = await app.get_last_messages(guid, limit=150)
+        # پیدا کردن نظرسنجی، خواندن رأی‌ها، تطبیق با لیست
 </code></pre>
 
-  <h3>قفل هنگام حضور و غیاب</h3>
-<pre><code>await app.lock_group(GROUP)
-# ... کار حضور و غیاب ...
-await app.unlock_group(GROUP)
-</code></pre>
-
-  <h3>هندلر</h3>
-<pre><code>@app.on_message()
-async def on_msg(event):
-    print(getattr(event, "text", None))
+  <h3>خواندن رأی‌دهندگان نظرسنجی موجود</h3>
+<pre><code>status = await app.get_poll_status(poll_id)
+voters = await app.get_poll_option_voters(
+    poll_id,
+    selection_index=0,
+    show_user_guids=True,
+    all_pages=True,
+)
 </code></pre>
 </div></section>
 
 <section id="faq"><div class="w">
-  <h2>نکات و خطاهای رایج</h2>
+  <h2>نکات مهم</h2>
   <ul class="l">
-    <li><strong>ModuleNotFoundError: maxrubika</strong> — پکیج را دوباره نصب کنید: <code class="i">pip install -U radvinshad==1.2.0</code></li>
-    <li><strong>نظرسنجی بدون اسم</strong> — ناشناس است؛ با <code class="i">is_anonymous=False</code> بسازید</li>
-    <li><strong>poll پیدا نشد</strong> — قدیمی‌تر از ۱۵۰ پیام است یا <code class="i">poll_id</code> را دستی بدهید</li>
-    <li><strong>session هر بار</strong> — نام session ثابت بماند و فایل پاک نشود</li>
+    <li>شناسه کاربر با <code class="i">u0</code> و گروه با <code class="i">g0</code> شروع می‌شود.</li>
+    <li>برای حضور و غیاب از روی رأی، نظرسنجی نباید ناشناس باشد.</li>
+    <li>نام session را ثابت نگه دارید تا هر بار دوباره لاگین نشود.</li>
+    <li>همه متدهای async را باید با <code class="i">await</code> صدا بزنید.</li>
   </ul>
 </div></section>
 </main>
 
 <footer><div class="w">
-  <p><strong>radvinshad 1.2.0</strong> · <code style="direction:ltr">pip install radvinshad==1.2.0</code></p>
-  <p style="margin-top:.3rem">مستندات کامل API · فارسی · موبایل و دسکتاپ</p>
+  <p><strong>radvinshad 1.2.0</strong></p>
+  <p style="margin-top:.25rem"><code style="direction:ltr">pip install radvinshad==1.2.0</code></p>
+  <p style="margin-top:.35rem">مستندات رسمی · تمام متدها · فارسی</p>
 </div></footer>
 </body>
 </html>
